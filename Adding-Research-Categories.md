@@ -1,4 +1,4 @@
-Research categories are added in the single `categories.json` file in the `config/tcresearchpatcher` folder.
+Research categories are added in the single `categories.json` file in the `config/tcresearchpatcher` folder. When updating this file, the game must be restarted to see the new contents.
 ## Format ##
 ```
 [
