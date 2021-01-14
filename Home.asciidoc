@@ -1,1 +1,1 @@
-Welcome to the ThaumcraftResearchPatcher wiki! This wiki will have examples for adding and patching Thaumcraft research.
+Welcome to the Thaumcraft Research Patcher wiki! This wiki will have examples for adding and patching Thaumcraft research. Visit the pages in the sidebar to get started.
