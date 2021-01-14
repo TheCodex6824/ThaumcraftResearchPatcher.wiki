@@ -1,4 +1,3 @@
-# Adding Research Categories #
 Research categories are added in the single `categories.json` file in the `config/tcresearchpatcher` folder.
 ## Format ##
 ```
