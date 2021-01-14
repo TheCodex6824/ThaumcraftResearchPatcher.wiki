@@ -69,7 +69,7 @@ All operations have a `path` operand (and possibly another operand) that are str
 }
 ```
 
-`test`: Determines if the existing value at `path` is equal to `value`. If they are not, the **entire patch** is discarded.
+`test`: Determines if the existing value at `path` is equal to `value`. If they are not, the **entire patch (everything else in the same `ops` object, even if they occurred before the test operation)** is discarded.
 ```
 {
     "op": "test",
