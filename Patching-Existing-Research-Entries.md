@@ -8,7 +8,7 @@ Research patches use the [JSON Patch](http://jsonpatch.com/) format for describi
         "key": "FIRSTSTEPS",
         "ops": [
             {
-                "op" "<your op here>",
+                "op": "<your op here>",
                 "path": "path/to/val",
                 ...
             }
