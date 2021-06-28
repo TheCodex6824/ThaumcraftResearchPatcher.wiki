@@ -110,6 +110,7 @@ Example (requires Thaumic Augmentation):
 ```
 ### Entity ###
 Type: `thaumcraft:entity`
+
 Object Properties:
 * `name`: The identifier of the entity. Required.
 * `inherit`: Specifies whether subclasses of the entity specified will be allowed. This can be useful if mods add variants of mobs that should not count for research. Optional, defaults to allowing subclasses.
