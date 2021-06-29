@@ -61,7 +61,6 @@ Type: `thaumcraft:item`
 Object Properties:
 * `name`: The identifier of the item. Required.
 * `meta`: The metadata (or damage value) of the item. Optional. Defaults to allowing any metadata value.
-* `nbt`: The item NBT values that will be matched on the item. Optional. Can be specified as a Minecraft NBT string or a JSON object. Defaults to ignoring NBT.
 
 Examples:
 ```
@@ -78,26 +77,27 @@ Examples:
 	    "name": "minecraft:iron_hoe",
 	    "meta": 1
 	}
-    },
-    {
-	"key": "!NamedDiamond",
-	"type": "thaumcraft:item",
-	"object": {
-	    "name": "minecraft:diamond",
-	    "nbt": "{display:{Name:\"Cool Diamond\"}}"
-	}
     }
 ]
 ```
 ### Item (Extended) ###
 Type: `tcresearchpatcher:item_extended`
 
-This is a variant of the `Item` type that supports comparing item capabilities. All of the object properties of the `Item` type are supported, in addition to:
+This is a variant of the `Item` type that supports comparing item NBT and capabilities. All of the object properties of the `Item` type are supported, in addition to:
+* `nbt`: The item NBT values that will be matched on the item. Optional. Can be specified as a Minecraft NBT string or a JSON object. Defaults to ignoring NBT.
 * `caps`: The capability NBT that will be compared to the stack. All capabilities present in this list must match in the stack. Note that this is only able to compare persistent capabilities that are saved to NBT. Optional, defaults to ignoring capabilities.
 
-Example (requires Thaumic Augmentation):
+Examples (the second scan entry requires Thaumic Augmentation):
 ```
 [
+    {
+	"key": "!NamedDiamond",
+	"type": "tcresearchpatcher:item_extended",
+	"object": {
+	    "name": "minecraft:diamond",
+	    "nbt": "{display:{Name:\"Cool Diamond\"}}"
+	}
+    },
     {
 	"key": "!FullConductor",
 	"type": "tcresearchpatcher:item_extended",
