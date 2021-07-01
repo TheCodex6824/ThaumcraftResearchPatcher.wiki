@@ -16,4 +16,9 @@ To delete an individual research entry, add a `remove` patch that deletes the re
 ]
 ```
 ## Removing Research Categories ##
-To remove a category, simply either move or delete all research in that category. Thaumcraft Research Patcher will automatically remove empty categories after everything is loaded.
+To remove a category, add that category's key to the `config/tcresearchpatcher.cfg` file, under the `CategoriesToRemove` entry:
+```
+S:CategoriesToRemove <
+    DELETE_CATEGORY
+>
+```
