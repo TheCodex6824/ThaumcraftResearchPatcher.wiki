@@ -142,3 +142,46 @@ Examples:
     }
 ]
 ```
+## Full Example ##
+This example adds a scan key, `!FullVisBattery`, that is given when scanning a fully charged Vis Battery block in the world. It also adds a research entry to the `BASICS` tab with two stages. The first stage requires `!FullVisBattery` to complete, and the second just displays text.
+### config/tcresearchpatcher/scans/example_scan.json ###
+```
+[
+    {
+	"key": "!FullVisBattery",
+	"type": "thaumcraft:block",
+	"object": {
+	    "name": "thaumcraft:vis_battery",
+	    "state": "[charge=10]"
+	}
+    }
+]
+```
+### config/tcresearchpatcher/entries/example_scan_entry.json ###
+```
+[
+    {
+	"key": "SCAN_EXAMPLE_ENTRY",
+	"name": "Scan Example Entry",
+	"icons": [
+	    "thaumcraft:vis_battery"
+	],
+	"category": "BASICS",
+	"location": [
+	    5,
+	    5
+	],
+	"stages": [
+	    {
+		"text": "Scan a fully charged Vis Battery to complete this research",
+		"required_research": [
+		    "!FullVisBattery"
+		]
+	    },
+	    {
+		"text": "You did it"
+	    }
+	]	
+    }	
+]
+```
