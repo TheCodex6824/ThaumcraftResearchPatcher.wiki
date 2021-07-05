@@ -1,3 +1,5 @@
 Research entries can be added in as many JSON files as desired in the `config/tcresearchpatcher/entries` folder. These entries will be refreshed when executing the `/tc reload` command, just like normal research entries. The format is the same as any other Thaumcraft research entry file, so it will not be gone over here. Thaumcraft includes an example research file in its jar, as well as its own research files, which may be useful to study when writing research.
 
+For convenience, the top-level `entries` object can be omitted, leaving an unnamed array as the top level that contains the actual entries. This is not required, however, and the standard Thaumcraft format is supported.
+
 When debugging parsing errors, note that they will appear above the research entries Thaumcraft itself loads. Due to technical reasons, Thaumcraft Research Patcher has to take part of the research loading into its own hands to dynamically load the new entries, which is why they appear first in the logs.
